@@ -29,7 +29,8 @@
 <h2>İnternet bağlantısı</h2>
 <p>Uygulama yalnızca şu durumlarda internete bağlanır ve bu isteklerde kişisel veri gönderilmez:</p>
 <ul>
-  <li>Döviz kurlarını almak için (günde bir kez).</li>
+  <li>Döviz kurlarını almak için (açılışta günde bir kez ve ana ekrandaki Piyasa kutusuna dokunduğunuzda; Türkiye Cumhuriyet Merkez Bankası'nın herkese açık kur dosyası, https://www.tcmb.gov.tr/kurlar/today.xml; yalnızca bu adres istenir, hiçbir bilgi gönderilmez).</li>
+  <li>Altın fiyatını almak için (aynı zamanlarda; gold-api.com açık uç noktası, https://api.gold-api.com/price/XAU; yalnızca bu adres istenir, hiçbir bilgi gönderilmez).</li>
   <li>Seçtiğiniz ülkenin resmi tatillerini almak için (Nager.Date açık API'si; yalnızca ülke kodu ve yıl gönderilir).</li>
   <li>Uygulama güncellemelerini almak için (Expo).</li>
 </ul>
@@ -39,6 +40,9 @@
 
 <h2>Yedekleme ve silme</h2>
 <p>Verileriniz iCloud cihaz yedeğinize dahil olabilir (Apple'ın kontrolündedir). Uygulamadan JSON dışa aktarma yaparsanız dosyayı nereye kaydedeceğinizi siz seçersiniz. Uygulamayı silmek tüm verileri cihazdan kaldırır.</p>
+
+<h2>Sorun bildirme</h2>
+<p>"Sorun bildir" e-posta uygulamanızı açar; mesaj yalnızca siz gönderirseniz bize ulaşır. Mesaja uygulama sürümü, işletim sistemi sürümü, telefon modeli ve sorunun yaşandığı ekran eklenir; tutar, ad, kart ya da hesap bilgisi eklenmez. Göndermeden önce mesajın tamamını görürsünüz.</p>
 
 <h2>Çocuklar</h2>
 <p>Uygulama çocuklardan bilgi toplamaz. Aile üyesi olarak girilen bilgiler de yalnızca cihazda kalır.</p>
@@ -60,13 +64,16 @@
 <p>If you pick a statement or loan plan PDF, it is read on the device and deleted right after processing; it is not kept. Only the first 6 and last 4 digits of a card number and the last 4 digits of a bank account number are stored. IBANs, national ID numbers and passwords are never read or stored.</p>
 
 <h2>Network access</h2>
-<p>The app connects to the internet only to fetch exchange rates (once a day), public holidays for the country you choose (Nager.Date public API; only the country code and year are sent), and app updates (Expo). No personal data is sent in these requests.</p>
+<p>The app connects to the internet only to fetch exchange rates (once a day at launch and when you tap the Market box on the home screen, from the Central Bank of the Republic of Türkiye's public rate file https://www.tcmb.gov.tr/kurlar/today.xml; only that address is requested and nothing is sent), the gold price (at the same times, from the public gold-api.com endpoint https://api.gold-api.com/price/XAU; only that address is requested and nothing is sent), public holidays for the country you choose (Nager.Date public API; only the country code and year are sent), and app updates (Expo). No personal data is sent in these requests.</p>
 
 <h2>Notifications and Face ID</h2>
 <p>Reminders are local notifications created on your device. Face ID / device passcode is handled by iOS for the app lock; the app has no access to biometric data.</p>
 
 <h2>Backup and deletion</h2>
 <p>Your data may be included in your iCloud device backup (controlled by Apple). If you export a JSON backup, you choose where to save it. Deleting the app removes all data from the device.</p>
+
+<h2>Reporting a problem</h2>
+<p>"Report a problem" opens your mail app; the message reaches us only if you send it. It includes the app version, operating system version, phone model and the screen where the problem happened; no amounts, names, card or account details are added. You see the whole message before sending.</p>
 
 <h2>Children</h2>
 <p>The app does not collect information from children. Family member details stay on the device.</p>
