@@ -16,7 +16,7 @@
 <body>
 
 <h1>Defterdar — Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 27 Kasım 2026</p>
+<p class="muted">Son güncelleme: 8 Aralık 2026</p>
 
 <p>Defterdar, kredi kartı, kredi, banka hesabı ve ev giderlerini takip etmeniz için kişisel bir finans uygulamasıdır. Gizliliğinizi şöyle koruruz:</p>
 
@@ -31,7 +31,9 @@
 <ul>
   <li>Döviz kurlarını almak için (açılışta günde bir kez ve ana ekrandaki Piyasa kutusuna dokunduğunuzda; Türkiye Cumhuriyet Merkez Bankası'nın herkese açık kur dosyası, https://www.tcmb.gov.tr/kurlar/today.xml; yalnızca bu adres istenir, hiçbir bilgi gönderilmez).</li>
   <li>Altın fiyatını almak için (aynı zamanlarda; gold-api.com açık uç noktası, https://api.gold-api.com/price/XAU; yalnızca bu adres istenir, hiçbir bilgi gönderilmez).</li>
+  <li>Ana para birimi olarak Türk lirası dışında bir para birimi seçerseniz, onun kurunu almak için (günde en fazla bir kez; Avrupa Merkez Bankası referans kurları, Frankfurter açık API'si https://api.frankfurter.dev; yalnızca para birimi kodu gönderilir). Türk lirası seçiliyken bu istek yapılmaz.</li>
   <li>Seçtiğiniz ülkenin resmi tatillerini almak için (Nager.Date açık API'si; yalnızca ülke kodu ve yıl gönderilir).</li>
+  <li>Resmî rakamları ve uygulama verilerini almak için (TÜFE, asgari ücret, kredi vergi oranları, resmi tatil düzeltmeleri, vergi takvimi, ekstre okuma tabloları; açılışta haftada en fazla bir kez, geliştiricinin GitHub Pages'te yayımladığı dosya https://tolgahan-atmaca.github.io/defterdar-data/data.json; yalnızca bu adres istenir, hiçbir bilgi gönderilmez).</li>
   <li>Uygulama güncellemelerini almak için (Expo).</li>
 </ul>
 
@@ -53,7 +55,7 @@
 <hr>
 
 <h1>Defterdar — Privacy Policy</h1>
-<p class="muted">Last updated: November 27, 2026</p>
+<p class="muted">Last updated: December 8, 2026</p>
 
 <p>Defterdar is a personal finance app for tracking credit cards, loans, bank accounts and household bills.</p>
 
@@ -64,7 +66,7 @@
 <p>If you pick a statement or loan plan PDF, it is read on the device and deleted right after processing; it is not kept. Only the first 6 and last 4 digits of a card number and the last 4 digits of a bank account number are stored. IBANs, national ID numbers and passwords are never read or stored.</p>
 
 <h2>Network access</h2>
-<p>The app connects to the internet only to fetch exchange rates (once a day at launch and when you tap the Market box on the home screen, from the Central Bank of the Republic of Türkiye's public rate file https://www.tcmb.gov.tr/kurlar/today.xml; only that address is requested and nothing is sent), the gold price (at the same times, from the public gold-api.com endpoint https://api.gold-api.com/price/XAU; only that address is requested and nothing is sent), public holidays for the country you choose (Nager.Date public API; only the country code and year are sent), and app updates (Expo). No personal data is sent in these requests.</p>
+<p>The app connects to the internet only to fetch exchange rates (once a day at launch and when you tap the Market box on the home screen, from the Central Bank of the Republic of Türkiye's public rate file https://www.tcmb.gov.tr/kurlar/today.xml; only that address is requested and nothing is sent), the gold price (at the same times, from the public gold-api.com endpoint https://api.gold-api.com/price/XAU; only that address is requested and nothing is sent), the exchange rate of your main currency if you choose one other than Turkish lira (at most once a day; European Central Bank reference rates via the Frankfurter public API https://api.frankfurter.dev; only the currency code is sent; no request is made while Turkish lira is selected), public holidays for the country you choose (Nager.Date public API; only the country code and year are sent), official figures and app data (consumer price index, minimum wage, loan tax rates, holiday corrections, tax calendar and statement-reading tables; at most once a week at launch, from the developer's file on GitHub Pages https://tolgahan-atmaca.github.io/defterdar-data/data.json; only that address is requested and nothing is sent), and app updates (Expo). No personal data is sent in these requests.</p>
 
 <h2>Notifications and Face ID</h2>
 <p>Reminders are local notifications created on your device. Face ID / device passcode is handled by iOS for the app lock; the app has no access to biometric data.</p>
